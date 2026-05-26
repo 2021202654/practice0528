@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=75.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ai-scientist"
+version = "0.1.0"
+description = "轻量 AI Agent 框架 — 热物理 AI Scientist"
+requires-python = ">=3.10"
+dependencies = [
+    "openai>=1.0",
+    "pydantic>=2.0",
+    "pyyaml>=6.0",
+]
+
+[project.scripts]
+ai-scientist = "run:main_cli"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["ai_scientist*"]
